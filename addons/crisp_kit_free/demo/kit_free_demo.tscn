@@ -1,0 +1,475 @@
+[gd_scene load_steps=34 format=3]
+
+[ext_resource type="Theme" path="res://addons/crisp_kit_free/crisp_kit_free.tres" id="1"]
+[ext_resource type="Script" path="res://addons/crisp_kit_free/demo/kit_free_demo.gd" id="2"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/play.png" id="3"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/common/star_full.png" id="4"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/common/star_empty.png" id="5"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/common/coin.png" id="6"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/home.png" id="7"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/settings.png" id="8"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/shop.png" id="9"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/prompts_light/key_w.png" id="10"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/prompts_light/key_a.png" id="11"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/prompts_light/key_s.png" id="12"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/prompts_light/key_d.png" id="13"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/prompts_light/key_space.png" id="14"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/prompts_light/mouse_left.png" id="15"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/prompts_light/pad_a.png" id="16"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/prompts_light/pad_b.png" id="17"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/pause.png" id="18"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/restart.png" id="19"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/sound_on.png" id="20"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/sound_off.png" id="21"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/music.png" id="22"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/close.png" id="23"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/check.png" id="24"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/arrow_left.png" id="25"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/arrow_right.png" id="26"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/menu.png" id="27"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/coin.png" id="28"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/heart.png" id="29"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/star.png" id="30"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/trophy.png" id="31"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/lock.png" id="32"]
+[ext_resource type="Texture2D" path="res://addons/crisp_kit_free/textures/1x/icons_white/info.png" id="33"]
+
+[node name="KitFreeDemo" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1")
+script = ExtResource("2")
+
+[node name="Background" type="ColorRect" parent="."]
+mouse_filter = 2
+color = Color(0.1333, 0.1686, 0.3333, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Margin" type="MarginContainer" parent="."]
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 28
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 28
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Columns" type="HBoxContainer" parent="Margin"]
+theme_override_constants/separation = 28
+layout_mode = 2
+
+[node name="Left" type="Control" parent="Margin/Columns"]
+custom_minimum_size = Vector2(440, 0)
+layout_mode = 2
+
+[node name="Window" type="PanelContainer" parent="Margin/Columns/Left"]
+theme_type_variation = &"WindowPanel"
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Body" type="VBoxContainer" parent="Margin/Columns/Left/Window"]
+theme_override_constants/separation = 10
+layout_mode = 2
+
+[node name="SliderRow" type="HBoxContainer" parent="Margin/Columns/Left/Window/Body"]
+theme_override_constants/separation = 12
+layout_mode = 2
+
+[node name="SliderLabel" type="Label" parent="Margin/Columns/Left/Window/Body/SliderRow"]
+text = "Progress"
+layout_mode = 2
+
+[node name="ProgressSlider" type="HSlider" parent="Margin/Columns/Left/Window/Body/SliderRow"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+size_flags_vertical = 4
+value = 70.0
+layout_mode = 2
+
+[node name="Progress" type="ProgressBar" parent="Margin/Columns/Left/Window/Body"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 24)
+value = 70.0
+layout_mode = 2
+
+[node name="Hints" type="CheckBox" parent="Margin/Columns/Left/Window/Body"]
+button_pressed = true
+text = "Show hints"
+layout_mode = 2
+
+[node name="LockedOption" type="CheckBox" parent="Margin/Columns/Left/Window/Body"]
+disabled = true
+text = "Disabled option"
+layout_mode = 2
+
+[node name="Vibration" type="CheckButton" parent="Margin/Columns/Left/Window/Body"]
+button_pressed = true
+text = "Vibration"
+layout_mode = 2
+
+[node name="NameEdit" type="LineEdit" parent="Margin/Columns/Left/Window/Body"]
+placeholder_text = "Player name"
+layout_mode = 2
+
+[node name="Hint" type="Label" parent="Margin/Columns/Left/Window/Body"]
+theme_type_variation = &"LabelMuted"
+text = "Plain Godot controls, styled by crisp_kit_free.tres"
+layout_mode = 2
+
+[node name="Spacer" type="Control" parent="Margin/Columns/Left/Window/Body"]
+size_flags_vertical = 3
+layout_mode = 2
+
+[node name="Buttons" type="HBoxContainer" parent="Margin/Columns/Left/Window/Body"]
+theme_override_constants/separation = 10
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="Margin/Columns/Left/Window/Body/Buttons"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+tooltip_text = "Adds 50 coins"
+text = "Play"
+icon = ExtResource("3")
+layout_mode = 2
+
+[node name="DisabledButton" type="Button" parent="Margin/Columns/Left/Window/Body/Buttons"]
+size_flags_horizontal = 3
+disabled = true
+text = "Sold out"
+layout_mode = 2
+
+[node name="FlatButton" type="Button" parent="Margin/Columns/Left/Window/Body/Buttons"]
+size_flags_horizontal = 3
+theme_type_variation = &"ButtonFlat"
+text = "Later"
+layout_mode = 2
+
+[node name="WindowTitle" type="Label" parent="Margin/Columns/Left"]
+theme_type_variation = &"LabelTitle"
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 10.0
+offset_bottom = 50.0
+grow_horizontal = 2
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Right" type="VBoxContainer" parent="Margin/Columns"]
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+layout_mode = 2
+
+[node name="Ribbon" type="PanelContainer" parent="Margin/Columns/Right"]
+theme_type_variation = &"Ribbon"
+custom_minimum_size = Vector2(360, 64)
+size_flags_horizontal = 4
+layout_mode = 2
+
+[node name="RibbonLabel" type="Label" parent="Margin/Columns/Right/Ribbon"]
+theme_type_variation = &"LabelTitle"
+text = "Level complete"
+horizontal_alignment = 1
+layout_mode = 2
+
+[node name="Stars" type="HBoxContainer" parent="Margin/Columns/Right"]
+alignment = 1
+theme_override_constants/separation = 6
+layout_mode = 2
+
+[node name="Star1" type="TextureRect" parent="Margin/Columns/Right/Stars"]
+texture = ExtResource("4")
+stretch_mode = 2
+layout_mode = 2
+
+[node name="Star2" type="TextureRect" parent="Margin/Columns/Right/Stars"]
+texture = ExtResource("4")
+stretch_mode = 2
+layout_mode = 2
+
+[node name="Star3" type="TextureRect" parent="Margin/Columns/Right/Stars"]
+texture = ExtResource("5")
+stretch_mode = 2
+layout_mode = 2
+
+[node name="Hud" type="HBoxContainer" parent="Margin/Columns/Right"]
+alignment = 1
+theme_override_constants/separation = 14
+layout_mode = 2
+
+[node name="CoinPill" type="PanelContainer" parent="Margin/Columns/Right/Hud"]
+theme_type_variation = &"ResourcePill"
+custom_minimum_size = Vector2(136, 40)
+size_flags_vertical = 4
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Margin/Columns/Right/Hud/CoinPill"]
+theme_override_constants/separation = 8
+layout_mode = 2
+
+[node name="CoinIcon" type="TextureRect" parent="Margin/Columns/Right/Hud/CoinPill/Row"]
+custom_minimum_size = Vector2(30, 30)
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
+layout_mode = 2
+
+[node name="CoinLabel" type="Label" parent="Margin/Columns/Right/Hud/CoinPill/Row"]
+unique_name_in_owner = true
+theme_type_variation = &"LabelOnBackground"
+size_flags_horizontal = 3
+text = "1250"
+horizontal_alignment = 1
+layout_mode = 2
+
+[node name="RoundHome" type="Button" parent="Margin/Columns/Right/Hud"]
+theme_type_variation = &"ButtonRound"
+custom_minimum_size = Vector2(64, 70)
+icon = ExtResource("7")
+icon_alignment = 1
+tooltip_text = "ButtonRound with the home icon"
+layout_mode = 2
+
+[node name="RoundSettings" type="Button" parent="Margin/Columns/Right/Hud"]
+theme_type_variation = &"ButtonRound"
+custom_minimum_size = Vector2(64, 70)
+icon = ExtResource("8")
+icon_alignment = 1
+tooltip_text = "ButtonRound with the settings icon"
+layout_mode = 2
+
+[node name="RoundShop" type="Button" parent="Margin/Columns/Right/Hud"]
+theme_type_variation = &"ButtonRound"
+custom_minimum_size = Vector2(64, 70)
+icon = ExtResource("9")
+icon_alignment = 1
+tooltip_text = "ButtonRound with the shop icon"
+layout_mode = 2
+
+[node name="Levels" type="PanelContainer" parent="Margin/Columns/Right"]
+layout_mode = 2
+
+[node name="Rows" type="VBoxContainer" parent="Margin/Columns/Right/Levels"]
+theme_override_constants/separation = 8
+layout_mode = 2
+
+[node name="LevelsLabel" type="Label" parent="Margin/Columns/Right/Levels/Rows"]
+text = "Level select"
+layout_mode = 2
+
+[node name="Tiles" type="HBoxContainer" parent="Margin/Columns/Right/Levels/Rows"]
+alignment = 1
+theme_override_constants/separation = 10
+layout_mode = 2
+
+[node name="Level1" type="Button" parent="Margin/Columns/Right/Levels/Rows/Tiles"]
+theme_type_variation = &"LevelTile"
+custom_minimum_size = Vector2(80, 88)
+disabled = false
+text = "1"
+layout_mode = 2
+
+[node name="Level2" type="Button" parent="Margin/Columns/Right/Levels/Rows/Tiles"]
+theme_type_variation = &"LevelTile"
+custom_minimum_size = Vector2(80, 88)
+disabled = false
+text = "2"
+layout_mode = 2
+
+[node name="Level3" type="Button" parent="Margin/Columns/Right/Levels/Rows/Tiles"]
+theme_type_variation = &"LevelTile"
+custom_minimum_size = Vector2(80, 88)
+disabled = false
+text = "3"
+layout_mode = 2
+
+[node name="Level4" type="Button" parent="Margin/Columns/Right/Levels/Rows/Tiles"]
+theme_type_variation = &"LevelTile"
+custom_minimum_size = Vector2(80, 88)
+disabled = true
+text = "4"
+layout_mode = 2
+
+[node name="Level5" type="Button" parent="Margin/Columns/Right/Levels/Rows/Tiles"]
+theme_type_variation = &"LevelTile"
+custom_minimum_size = Vector2(80, 88)
+disabled = true
+text = "5"
+layout_mode = 2
+
+[node name="Prompts" type="PanelContainer" parent="Margin/Columns/Right"]
+theme_type_variation = &"PanelInset"
+layout_mode = 2
+
+[node name="Row" type="HBoxContainer" parent="Margin/Columns/Right/Prompts"]
+alignment = 1
+theme_override_constants/separation = 8
+layout_mode = 2
+
+[node name="PromptsLabel" type="Label" parent="Margin/Columns/Right/Prompts/Row"]
+theme_type_variation = &"LabelMuted"
+text = "Input prompts"
+layout_mode = 2
+
+[node name="KeyW" type="TextureRect" parent="Margin/Columns/Right/Prompts/Row"]
+texture = ExtResource("10")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="KeyA" type="TextureRect" parent="Margin/Columns/Right/Prompts/Row"]
+texture = ExtResource("11")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="KeyS" type="TextureRect" parent="Margin/Columns/Right/Prompts/Row"]
+texture = ExtResource("12")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="KeyD" type="TextureRect" parent="Margin/Columns/Right/Prompts/Row"]
+texture = ExtResource("13")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="KeySpace" type="TextureRect" parent="Margin/Columns/Right/Prompts/Row"]
+texture = ExtResource("14")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="MouseLeft" type="TextureRect" parent="Margin/Columns/Right/Prompts/Row"]
+texture = ExtResource("15")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="PadA" type="TextureRect" parent="Margin/Columns/Right/Prompts/Row"]
+texture = ExtResource("16")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="PadB" type="TextureRect" parent="Margin/Columns/Right/Prompts/Row"]
+texture = ExtResource("17")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="Icons" type="HFlowContainer" parent="Margin/Columns/Right"]
+alignment = 1
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 8
+layout_mode = 2
+
+[node name="IconPlay" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("3")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconPause" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("18")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconRestart" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("19")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconSoundOn" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("20")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconSoundOff" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("21")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconMusic" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("22")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconClose" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("23")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconCheck" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("24")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconArrowLeft" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("25")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconArrowRight" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("26")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconMenu" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("27")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconHome" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("7")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconSettings" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("8")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconShop" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("9")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconCoin" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("28")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconHeart" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("29")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconStar" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("30")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconTrophy" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("31")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconLock" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("32")
+stretch_mode = 3
+layout_mode = 2
+
+[node name="IconInfo" type="TextureRect" parent="Margin/Columns/Right/Icons"]
+texture = ExtResource("33")
+stretch_mode = 3
+layout_mode = 2
